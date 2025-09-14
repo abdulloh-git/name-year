@@ -1,14 +1,9 @@
-function getName() {
-    let userName = prompt("Enter your name");
-    return userName;
-}
-function getBirthYear() {
-    let userBirthYear = prompt("Enter the year you were born");
-    return userBirthYear;
-}
-function getCurrentYear() {
-    let userCurrentYear = prompt("Enter the current year");
-    return userCurrentYear;
+function message(name, currentYear, birthYear) {
+    let age = currentYear - birthYear;
+    return name + ", you are " + age + " years old.";
 }
 
-alert("Your name is " + getName() + ", you are " + (getCurrentYear()  - getBirthYear()) + " years old.")
+let name = prompt("Enter your name");
+let currentYear = +prompt("Enter the current year");
+let birthYear = +prompt("Enter your birth year");
+message(name, currentYear, birthYear);
